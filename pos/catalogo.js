@@ -77,13 +77,6 @@ const catalogo_data = [
         "CodigoLote": "L AJOH"
     },
     {
-        "Codigo": "RM-PRO-BAH",
-        "Nombre": "BAHARAT",
-        "Precio_Mayorista": 4200,
-        "Precio_Venta": 12000,
-        "CodigoLote": "L BAHA"
-    },
-    {
         "Codigo": "RM-BLE-BBQ",
         "Nombre": "BBQ",
         "Precio_Mayorista": 4200,
@@ -154,15 +147,8 @@ const catalogo_data = [
         "CodigoLote": "L ZAAT"
     },
     {
-        "Codigo": "RM-BLE-BUR",
-        "Nombre": "Blend Burger",
-        "Precio_Mayorista": 4200,
-        "Precio_Venta": 12000,
-        "CodigoLote": "L BBUR"
-    },
-    {
         "Codigo": "RM-BLE-SLO",
-        "Nombre": "Sloopy Joe",
+        "Nombre": "Sloppy Joe",
         "Precio_Mayorista": 4200,
         "Precio_Venta": 12000,
         "CodigoLote": "L SLOO"

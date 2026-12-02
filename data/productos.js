@@ -439,7 +439,7 @@ Toque Fresco: Espolvorealo sobre tomates reliquia con oliva, ensaladas de pepino
 
     {
         id: 26,
-        nombre: "Sloopy Joe",
+        nombre: "Sloppy Joe",
         categoria: "blends",
         emoji: "🍔",
         imagen: "products/sloppy_joe_v2.png",
@@ -448,14 +448,14 @@ Toque Fresco: Espolvorealo sobre tomates reliquia con oliva, ensaladas de pepino
 
 ¿Qué es un Sloppy Joe? Es EL sándwich americano por excelencia: carne molida en una salsa dulce, ahumada y especiada, servida en un pan brioche. "Sloppy" porque se desborda gloriosamente. Nació en los años '30 en USA y es ícono de la cocina casera americana.
 
-Nuestro blend artesanal tiene todo para prepararlo: pimentón, cebolla, pimiento verde, mascabo, mostaza, ajo, pimentón ahumado, cayena, apio, clavo y un toque cítrico. Perfil dulce, tomate y ahumado.
+Nuestra fórmula V2.0 equilibra tomate concentrado, cebolla granulada, azúcar mascabo, pimentón dulce y ahumado, pimiento verde, mostaza amarilla, semillas de apio, levadura nutricional y acidez frutal calibrada, con picor amable y textura brillante.
 
-Modo de uso: Dorar carne molida en un sartén con un poco de aceite de oliva, incorporar dos cucharadas de Sloppy Joe y mezclar, agregar caldo o agua hasta reducir.... tostar pan brioche o pan de hamburguesa incorporar el preparado con una feta de queso cheddar o cual te guste.....listo
+Modo de uso: 1. Dorar 500 g de carne picada vacuna en sartén a fuego medio-alto. 2. Agregar 2 cucharadas colmadas (35–40 g) del blend Sloppy Joe y mezclar 30 seg. 3. Sumar 1 taza de puré o salsa de tomate (200–250 g) + ½ taza de agua (100 ml) (opcional: unas gotas de salsa inglesa). 4. Cocinar 7–10 min a fuego medio-bajo hasta espesar brillante. Servir en pan brioche o de hamburguesa.
 
 Ideal para: Sándwiches, hot dogs, carnes desmenuzadas, hamburguesas, nachos.
 
 📦 Envase 50g · Hecho a mano · Producto artesanal · Traslasierra 🌐 rojomalbec.com.ar`,
-        ingredientes: "Tomate deshidratado, cebolla en escama, pimenton nacional (dulce), azucar mascabo, mostaza amarilla, harina de arroz, ajo granulado, pimenton español (ahumado), pimiento verde deshidratado, levadura nutricional, sal marina, cayena roja, semillas de apio, acido citrico, oregano, clavo de olor",
+        ingredientes: "Tomate deshidratado en polvo, cebolla en escama, pimentón dulce (200 ASTA), azúcar mascabo, harina de arroz, ajo granulado, pimentón español ahumado, pimiento verde deshidratado, sal marina fina, mostaza amarilla, levadura nutricional, semillas de apio, ácido cítrico, orégano, cayena roja, ácido málico, goma xántica, clavo de olor, vitamina E (tocoferol). CONTIENE MOSTAZA Y APIO.",
         maridaje: "Sandwiches, hot dogs, carnes desmenuzadas"
     },
 
