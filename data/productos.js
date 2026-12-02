@@ -116,19 +116,19 @@ Está diseñada para acompañar tu cerveza favorita. Una pinta fría, una buena 
         tagline: "Cítricos del Mediterráneo con el fuego latinoamericano.",
         descripcion: `🍋 SAL MARINA CON LIMÓN & CHILE — Sal Saborizada de Autor · Edición Sales Gourmet · Rojo Malbec
 
-La chispa exacta que le faltaba a tus platos. Un blend vibrante donde la pureza crujiente de la sal marina se combina con la frescura ácida de la cáscara de limón deshidratada y el golpe de calor justo del chile triturado.
+La chispa exacta que le faltaba a tus platos. Un blend vibrante donde la pureza crujiente de la sal marina entrefina se combina con cáscara de limón deshidratada casera (sin albedo amargo), ácido cítrico anhidro, achiote, pimentón nacional dulce y un toque sutil de Ají Chaotian.
 
-⚠️ NO ES PICANTE. El chile está tratado para aportar solo sabor y color, sin generar ardor. Es apta para todo público.
+✨ Picor sutil y equilibrado (sin ardor invasivo), pensada para aportar aroma cítrico real, acidez viva y color sin tapar el plato. Apta para todo público.
 
-El resultado: un perfil estimulante y adictivo. El cítrico despierta inmediatamente el paladar, mientras que el calor sutil del chile prolonga el sabor. Fresco, picante y salado en un solo grano.
+El resultado: un perfil estimulante y adictivo. La acidez cítrica y el limoneno despiertan inmediatamente el paladar, mientras que el toque suave del chile prolonga el sabor. Fresca, vibrante y salada en un solo grano.
 
-Sugerencias: Ideal para pescados a la parrilla, mariscos, pollo asado, paltas, ensaladas frescas, o incluso para hacer el clásico "escarchado" (borde de sal) en las copas de coctelería y Margaritas.
+Sugerencias: Ideal para pescados a la parrilla, mariscos, ceviches, pollo asado, paltas, frutas frescas o para hacer el clásico "escarchado" (borde de sal) en copas de Michelada y Margaritas.
 
-Tip del blender: Usala tambien como "sal de acabado" (finish salt) al momento de servir en la mesa. Si la usás durante la cocción de la olla, el limón puede perder su golpe aromático fresco.
+Tip del blender: Usala también como "sal de acabado" (finish salt) al momento de emplatar. Si la usás al final fuera del fuego, la cáscara de limón conserva todo su golpe aromático fresco.
 
 📦 Envase 100g · Hecho a mano · Producto artesanal · Traslasierra 🌐 rojomalbec.com.ar`,
-        ingredientes: "Sal marina, cascara de limon deshidratada, chile triturado",
-        maridaje: "Ceviche, pescados a la plancha, tacos, aguachile"
+        ingredientes: "Sal marina entrefina, cáscara de limón deshidratada (sin albedo), achiote, pimentón nacional dulce (200 ASTA), ácido cítrico anhidro, ají Chaotian, vitamina E tocoferol (antioxidante)",
+        maridaje: "Ceviche, pescados a la plancha, paltas, escarchado de copas"
     },
 
     {
