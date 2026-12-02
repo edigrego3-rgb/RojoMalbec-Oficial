@@ -157,13 +157,7 @@
     },
     {
         "Codigo": "L VCAL",
-        "Nombre": "Vital Caldo",
-        "Precio_Mayorista": 6200,
-        "Precio_Venta": 14000
-    },
-    {
-        "Codigo": "L VPAR",
-        "Nombre": "Vital Parrillera",
+        "Nombre": "Caldo de Autor",
         "Precio_Mayorista": 6200,
         "Precio_Venta": 14000
     },

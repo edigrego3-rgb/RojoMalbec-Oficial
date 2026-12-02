@@ -193,7 +193,6 @@ function renderProducts() {
     }
 
     grid.innerHTML = filtered.map(prod => {
-        const vitalBadge = prod.sinSodio ? '<span class="vital-indicator">💚 0% Sodio</span>' : '';
         const encodedPath = prod.imagen ? encodeURI(prod.imagen) : '';
         const imageHtml = prod.imagen
             ? `<img src="${encodedPath}" alt="${prod.nombre}" class="product-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">`
@@ -209,7 +208,6 @@ function renderProducts() {
                 <div class="product-info">
                     <div class="product-name">${prod.nombre}</div>
                     <div class="product-tagline">${prod.tagline}</div>
-                    ${vitalBadge}
                 </div>
             </div>
         `;
@@ -237,9 +235,6 @@ function openProductModal(id) {
     document.getElementById('productModalDescripcion').textContent = prod.descripcion;
     document.getElementById('productModalIngredientes').textContent = prod.ingredientes;
     document.getElementById('productModalMaridaje').textContent = prod.maridaje;
-    
-    const vitalBadge = document.getElementById('productModalVitalBadge');
-    if (vitalBadge) vitalBadge.style.display = prod.sinSodio ? 'block' : 'none';
 
     elements.productModal?.classList.add('active');
 }

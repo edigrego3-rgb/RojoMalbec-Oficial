@@ -481,31 +481,26 @@ Tip del blender: Calentar el vino con el blend a fuego muy lento (idealmente a 7
         maridaje: "Vino tinto, sidra, pera al vino, mermeladas"
     },
 
-    // ═══════════════════════════════════════════════════════════════
-    // 💚 LÍNEA VITAL - 0% SODIO (7 productos)
-    // ═══════════════════════════════════════════════════════════════
-
     {
         id: 31,
-        nombre: "Vital Caldo Sabor Ancestral",
-        categoria: "vital",
-        emoji: "🍵",
-        imagen: "products/vital_caldo_v2.png",
-        tagline: "Cuádruple sinergia umami 0% sodio · Fórmula mejorada v2.0",
-        descripcion: `🍄 VITAL CALDO — Sabor Ancestral Línea Vital · 0% Sodio · Rojo Malbec
+        nombre: "Caldo de Autor",
+        categoria: "blends",
+        emoji: "🍲",
+        imagen: "products/caldo-de-autor.png",
+        tagline: "Fondo Umami de Huerta & Bosque · 0% Sal Agregada",
+        descripcion: `🍲 CALDO DE AUTOR — Fondo Umami de Huerta & Bosque · 0% Sal Agregada · Rojo Malbec
 
-La evolución del caldo saludable. Un potenciador de sabor 100% natural, libre de sodio y químicos. Diseñado con una cuádruple sinergia umami (levadura nutricional, alga kombu, hongos shiitake y hongo de pino) combinada con tomate deshidratado y un ancla de sabor ácida de ácido cítrico que simula perfectamente el golpe del sodio.
+Un fondo concentrado de cocina artesanal 100% vegetal y sin sal agregada. Combina la profundidad umami de la levadura nutricional, los hongos shiitake, el hongo de pino y el alga kombu con tomate deshidratado, cebolla quemada, zanahoria, zapallo, puerro, arroz tostado y un bouquet garni equilibrado.
 
 ⚠️ CONTIENE APIO. Declaración obligatoria de alérgenos.
 
-Modo de uso: Caldo exprés: disolver 10-12g en 250ml de agua hirviendo y hervir 5 minutos para hidratar los hongos. Condimento: espolvorear directo sobre arroces, pastas o vegetales.
+Modo de uso: Para un arroz o caldo para 2 personas disolver 5–6 g (1 cucharadita colmada) en agua caliente, o 1 cucharada sopera (10–15 g) por litro en olla con cocción suave para hidratar los hongos y vegetales.
 
-Ideal para: Hipertensos, dietas sin sal, deportistas y cocina plant-based de alto sabor.
+Ideal para: Arroces, risottos, sopas caseras, guisos de legumbres, polenta, purés y fondos vegetales.
 
-📦 Envase 100g/200g · 100% vegetal · 0% sodio · Apto hipertensos · Traslasierra 🌐 rojomalbec.com.ar`,
-        ingredientes: "Levadura nutricional, alga kombu deshidratada, shiitake deshidratado, cebolla en polvo, ajo en polvo, hongo de pino deshidratado, tomate deshidratado en polvo, zanahoria deshidratada en polvo, arroz parbolizado tostado molido, apio seco*, perejil seco, jengibre molido, cúrcuma, pimienta negra molida, ácido cítrico. (*) CONTIENE APIO.",
-        maridaje: "Arroces, guisos de legumbres, sopas base, masas y panes sin sal",
-        sinSodio: true
+📦 Envase 50g · Hecho a mano · Producto artesanal · Traslasierra 🌐 rojomalbec.com.ar`,
+        ingredientes: "Levadura nutricional, hongo shiitake, tomate, zanahoria, hongo de pino, cebolla, zapallo, ajo, arroz tostado, puerro, alga kombu, perejil, cebolla quemada, limón, jengibre, semillas de apio*, pimienta negra, ácido cítrico, tomillo, ácido málico y laurel. (*) CONTIENE APIO.",
+        maridaje: "Arroces, risottos, guisos de legumbres, sopas base y vegetales asados"
     },
 
     {
@@ -764,7 +759,6 @@ El resultado es un mate que no se lava rápido, con un perfume a chocolate y cí
 const categorias = {
     sales: { nombre: "Sales Gourmet", icono: "🧂", color: "#f5f5f5" },
     blends: { nombre: "Blends de Especias", icono: "🌶️", color: "#fff3e0" },
-    vital: { nombre: "Línea Vital (0% Sodio)", icono: "💚", color: "#e8f5e9" },
     pimientas: { nombre: "Pimientas de Autor", icono: "🌶️", color: "#ffebee" },
     mocktails: { nombre: "Bases Mocktails", icono: "🍹", color: "#e3f2fd" },
     tes: { nombre: "Tés de Autor", icono: "🍵", color: "#fce4ec" }

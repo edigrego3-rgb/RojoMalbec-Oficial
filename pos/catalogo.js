@@ -182,18 +182,11 @@ const catalogo_data = [
         "CodigoLote": "L JERK"
     },
     {
-        "Codigo": "RM-VIT-CAL",
-        "Nombre": "Vital Caldo",
+        "Codigo": "RM-BLE-CAL",
+        "Nombre": "Caldo de Autor",
         "Precio_Mayorista": 6200,
         "Precio_Venta": 14000,
         "CodigoLote": "L VCAL"
-    },
-    {
-        "Codigo": "RM-VIT-PAR",
-        "Nombre": "Vital Parrillera",
-        "Precio_Mayorista": 6200,
-        "Precio_Venta": 14000,
-        "CodigoLote": "L VPAR"
     },
     {
         "Codigo": "RM-PIM-NEG",
