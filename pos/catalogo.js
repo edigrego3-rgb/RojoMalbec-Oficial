@@ -186,7 +186,7 @@ const catalogo_data = [
         "Nombre": "Caldo de Autor",
         "Precio_Mayorista": 6200,
         "Precio_Venta": 14000,
-        "CodigoLote": "L VCAL"
+        "CodigoLote": "L CAUT"
     },
     {
         "Codigo": "RM-PIM-NEG",
