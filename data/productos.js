@@ -278,7 +278,7 @@ Trátala como un ingrediente más, no solo como sal. Si vas a hacer un pollo al 
 
 Más que un condimento, un perfume para tu cocina.
 
-Olvídate del ajo en polvo industrial. Este es un blend de autor diseñado con 14 ingredientes seleccionados para crear capas de sabor. Una base de ajo y cebolla potentes, equilibrados con notas cítricas y un bouquet de hierbas finas.
+Olvídate del ajo en polvo industrial. Este es un blend de autor diseñado con 17 ingredientes seleccionados para crear capas de sabor. Una base de ajo y cebolla potentes, equilibrados con notas cítricas y un bouquet de hierbas finas.
 
 ✨ La Diferencia Gourmet:
 
@@ -302,8 +302,9 @@ Carnes Blancas: Frota pollo, cerdo o pescado antes de hornear.
 
 Hidrátalo con un poco de aceite de oliva unos minutos antes de usar. Esto despierta el limón y las hierbas secas, recuperando la frescura original del "jardín" antes de cocinar.
 
+⚠️ CONTIENE APIO · 0% SAL AGREGADA.
 📦 Envase 50g · Hecho a mano · Producto artesanal · Traslasierra 🌐 rojomalbec.com.ar`,
-        ingredientes: "Ajo granulado, semillas de hinojo, romero, tomillo, albahaca, mejorana, estragon, cebolla en escama, cascara de limon deshidratada, azucar mascabo, pimienta negra en grano, semillas de apio, flor de lavanda",
+        ingredientes: "Ajo granulado, cebolla en escama, cáscara de limón deshidratada, azúcar mascabo, albahaca, semillas de hinojo, tomillo, romero, mejorana, pimienta negra en grano, fosfato tricálcico, estragón, semillas de apio, aceite de oliva extra virgen, flor de lavanda, arroz parborizado. Antioxidante: vitamina E (tocoferol). ⚠️ CONTIENE APIO.",
         maridaje: "Pan de ajo, pastas, carnes, mantecas saborizadas, vegetales asados"
     },
 

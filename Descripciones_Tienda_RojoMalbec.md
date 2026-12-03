@@ -138,7 +138,7 @@ Un blend ceremonial que ha perfumado las cocinas persas durante milenios. La cú
 
 Para los verdaderos amantes del ajo. Una base generosa de ajo granulado se enriquece con un ramillete de hierbas mediterráneas y provenzales. Notas sutiles de hinojo, lavanda y limón aportan complejidad, mientras el mascabo agrega un toque de dulzura terrosa.
 
-*Ingredientes: Ajo, hinojo, romero, tomillo, albahaca, mejorana, estragón, cebolla, cáscara de limón, azúcar mascabo, pimienta negra, semillas de apio, flor de lavanda.*
+*Ingredientes: Ajo granulado, cebolla en escama, cáscara de limón deshidratada, azúcar mascabo, albahaca, semillas de hinojo, tomillo, romero, mejorana, pimienta negra en grano, fosfato tricálcico, estragón, semillas de apio, aceite de oliva extra virgen, flor de lavanda, arroz parborizado. Antioxidante: vitamina E (tocoferol). Contiene apio.*
 
 **Maridaje sugerido:** Pan de ajo, pastas, carnes, mantecas saborizadas, vegetales asados.
 
