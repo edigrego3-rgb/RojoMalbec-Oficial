@@ -256,9 +256,9 @@ El blend emblema de la cocina bengalí y del este de India. Cinco semillas enter
 
 **El verde esmeralda de Bronte.**
 
-Una versión seca del legendario pesto alla trapanese siciliano. El pistacho partido protagoniza junto al tomate deshidratado y la albahaca. Levadura nutricional aporta el toque umami que normalmente da el queso. Listo para rehidratar con aceite de oliva.
+Una versión seca del legendario pesto alla trapanese siciliano. El pistacho partido protagoniza junto al tomate deshidratado, la albahaca, el umami silencioso del hongo shiitake y zanahoria deshidratada (sin lácteos ni levadura nutricional). Listo para rehidratar con aceite de oliva.
 
-*Ingredientes: Pistacho, tomate deshidratado, levadura nutricional, albahaca, sal marina, perejil, cebolla, pimienta blanca, cayena, cáscara de limón, hinojo.*
+*Ingredientes: Pistacho partido, tomate deshidratado, albahaca, sal marina, ajo granulado, perejil, zanahoria deshidratada, hongo shiitake, pimienta blanca, semillas de hinojo, hojas de hinojo, cayena amarilla, cáscara de limón. Antioxidante: vitamina E (tocoferol). Contiene pistacho (fruto seco).*
 
 **Maridaje sugerido:** Pastas, focaccia, pescados, bruschetta, risotto.
 
