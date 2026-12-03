@@ -254,9 +254,9 @@ El blend emblema de la cocina bengalí y del este de India. Cinco semillas enter
 
 ### PESTO SICILIANO CON PISTACHO
 
-**El verde esmeralda de Bronte.**
+**Del Etna a Trapani: pistacho, tomate y albahaca.**
 
-Una versión seca del legendario pesto alla trapanese siciliano. El pistacho partido protagoniza junto al tomate deshidratado, la albahaca, el umami silencioso del hongo shiitake y zanahoria deshidratada (sin lácteos ni levadura nutricional). Listo para rehidratar con aceite de oliva.
+Una versión seca y auténtica del clásico pesto siciliano alla Trapanese, con puro pistacho partido como protagonista (36,5%), tomate deshidratado (32%), albahaca, hinojo, hongo shiitake y zanahoria deshidratada (100% vegetal, sin lácteos ni levadura nutricional). Hidratar 1 cda con 1 cda de agua tibia 1–2 min y emulsionar con 2–3 cdas de aceite de oliva virgen extra.
 
 *Ingredientes: Pistacho partido, tomate deshidratado, albahaca, sal marina, ajo granulado, perejil, zanahoria deshidratada, hongo shiitake, pimienta blanca, semillas de hinojo, hojas de hinojo, cayena amarilla, cáscara de limón. Antioxidante: vitamina E (tocoferol). Contiene pistacho (fruto seco).*
 

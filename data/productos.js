@@ -656,6 +656,36 @@ Rinde varias infusiones: Al igual que el buen té, podés reinfusionar las misma
         maridaje: "Postres de vainilla, budines cítricos, frutos secos, lectura nocturna"
      },
     {
+        id: 55,
+        nombre: "Pesto Siciliano con Pistacho",
+        categoria: "blends",
+        emoji: "🌿",
+        imagen: "products/pesto_siciliano.jpg",
+        tagline: "Del Etna a Trapani: pistacho, tomate y albahaca.",
+        descripcion: `🌿 PESTO SICILIANO CON PISTACHO — Del Etna a Trapani · Blend de Autor · Rojo Malbec
+
+Una versión seca y auténtica del clásico pesto siciliano alla Trapanese, elevada con puro pistacho partido como protagonista (36,5%) inspirado en el "oro verde" de las laderas del Etna.
+
+Combinamos la untuosidad crocante del pistacho con tomate deshidratado dulce (32%), albahaca aromática, perejil, semillas y hojas de hinojo, ajo, pimienta blanca, cayena amarilla y cáscara de limón.
+
+✨ El Secreto V3.0 (100% Vegetal, Sin Lácteos ni Levadura):
+Reemplazamos quesos y levaduras por la sinergia umami silenciosa entre el tomate y el hongo shiitake micronizado, redondeando la acidez con zanahoria deshidratada. Así el pistacho brilla limpio en primer plano y la salsa queda untuosa, rojo-terracota con destellos verdes y llena de carácter mediterráneo.
+
+👨‍🍳 Modo de Preparación (2 pasos clave):
+1. Hidratar 1 cucharada colmada (15 g) de Pesto Siciliano con 1 cucharada (15 ml) de agua tibia durante 1 a 2 minutos (despierta el tomate y la zanahoria).
+2. Sumar 2 a 3 cucharadas (30–45 ml) de buen aceite de oliva virgen extra y emulsionar con fuerza.
+
+🍽️ Ideal para:
+• Pastas largas o cortas (sumar un chorrito del agua de cocción).
+• Bruschettas de masa madre, burratas frescas y carpaccios vegetales.
+• Pescados blancos al horno o pollo grillado como costra seca o salsa final.
+
+⚠️ CONTIENE PISTACHO (FRUTO SECO). 100% Vegetal · Sin lácteos.
+📦 Envase 50g · Hecho a mano · Producto artesanal · Traslasierra 🌐 rojomalbec.com.ar`,
+        ingredientes: "Pistacho partido (36,5%), tomate deshidratado, albahaca, sal marina, ajo granulado, perejil, zanahoria deshidratada, hongo shiitake, pimienta blanca, semillas de hinojo, hojas de hinojo, cayena amarilla, cáscara de limón. Antioxidante: vitamina E (tocoferol). CONTIENE PISTACHO (FRUTO SECO).",
+        maridaje: "Pastas, bruschettas, focaccia, pescados blancos, risotto, burrata"
+    },
+    {
         id: 21,
         nombre: "Mole Mexicano de Autor",
         categoria: "blends",
