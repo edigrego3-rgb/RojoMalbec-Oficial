@@ -98,7 +98,7 @@ Inspirada en las sales volcánicas del Pacífico, esta versión artesanal combin
 
 Originaria de la región montañosa de Svaneti en Georgia, esta sal ancestral combina hierbas frescas, especias cálidas y flores de calendula con el toque dorado del azafrán. Un blend de tradición milenaria que aporta capas de sabor únicas a cualquier preparación.
 
-*Ingredientes: Sal marina, ajo, perejil, cilantro, fenogreco, hinojo, tomillo, romero, flor de caléndula, cáscara de limón, azafrán.*
+*Ingredientes: Sal marina entrefina, ajo fresco, perejil fresco, cáscara de limón fresco, coriandro, fenogreco, cilantro fresco, flor de caléndula, ají molido, pimienta negra en grano, kümmel (alcaravea), semillas de eneldo, azafrán en polvo.*
 
 **Maridaje sugerido:** Khachapuri, carnes estofadas, vegetales asados, sopas.
 
