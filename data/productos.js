@@ -343,7 +343,7 @@ Vegetales: Probá espolvorear unas batatas o choclos antes de asarlos.
 ¡Ensuciarse las manos! Este producto se llama "Rub" (frotar) por algo. Secá bien la carne, cubrila generosamente con el polvo y masajeá para que se adhiera bien. Dejalo reposar 20 minutos antes de cocinar. Eso crea la magia.
 
 📦 Envase 50g · Hecho a mano · Producto artesanal · Traslasierra 🌐 rojomalbec.com.ar`,
-        ingredientes: "Tomate deshidratado, pimenton español (ahumado), ajo granulado, cebolla en escama, azucar mascabo, hongo shitake, sal marina, levadura nutricional, cafe tostado, canela quebrada, pimienta blanca en grano, cascarilla de cafe, cayena roja, merken chileno, jengibre en polvo, enebro, coriandro, semillas de apio, laurel, mejorana",
+        ingredientes: "Tomate deshidratado, pimentón español (ahumado), ajo granulado, cebolla en escama, azúcar de coco, hongo shiitake (tallo), sal marina, levadura nutricional, café tostado, pimienta blanca en grano, cascarilla de café, canela quebrada, fosfato tricálcico, cayena amarilla, merkén chileno, jengibre raíz, enebro, coriandro, semillas de apio, laurel, mejorana. ⚠️ CONTIENE APIO.",
         maridaje: "Costillas, brisket, pulled pork, alitas de pollo, vegetales ahumados"
     },
 
@@ -397,7 +397,7 @@ Snacks: ¡Dale un giro único a tus pochoclos, frutos secos o chips!
 👇 ¡Sumalo a tu pedido y descubrí el verdadero sabor de Japón!
 
 📦 Envase 50g · Hecho a mano · Producto artesanal · Traslasierra 🌐 rojomalbec.com.ar`,
-        ingredientes: "Pimiento gochigaru, cayena roja, semillas de sesamo blanco, semillas de sesamo negro, cascara de mandarina deshidratada, jengibre raiz, semillas de amapola, pimienta de sichuan, alga kombu",
+        ingredientes: "Pimiento gochigaru (flakes), cayena roja, semillas de sésamo blanco tostado, semillas de sésamo negro tostado, cáscara de mandarina deshidratada, jengibre raíz, semillas de amapola, pimienta de Sichuan, alga kombu. Antioxidante: vitamina E (tocoferol). ⚠️ CONTIENE SÉSAMO.",
         maridaje: "Ramen, udon, arroz, gyozas, tempura, aguacate"
     },
 

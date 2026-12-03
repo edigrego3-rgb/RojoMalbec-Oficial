@@ -160,9 +160,9 @@ El "especias" en árabe, este blend es el corazón de la cocina del Medio Orient
 
 **El arte del asado, perfeccionado.**
 
-Un homenaje a la cultura del fuego y el humo. Este BBQ rub de autor combina la profundidad del pimentón ahumado con la umami de los hongos shiitake, el dulce del mascabo y notas tostadas de café. Capas de especias se revelan lentamente durante la cocción, creando cortezas caramelizadas perfectas.
+Un homenaje a la cultura del fuego y el humo. Este BBQ rub de autor combina la profundidad del pimentón ahumado con el umami de los hongos shiitake y la levadura nutricional, el perfil toffee del azúcar de coco y notas tostadas de café. Capas de especias se revelan lentamente durante la cocción, creando cortezas caramelizadas perfectas.
 
-*Ingredientes: Tomate deshidratado, pimentón ahumado, ajo, cebolla, azúcar mascabo, hongos shiitake, sal marina, levadura nutricional, café tostado, canela, pimienta blanca, cayena, merkén, jengibre, enebro, coriandro, apio, laurel, mejorana.*
+*Ingredientes: Tomate deshidratado, pimentón ahumado, ajo granulado, cebolla en escama, azúcar de coco, hongo shiitake (tallo), sal marina, levadura nutricional, café tostado, pimienta blanca, cascarilla de café, canela quebrada, fosfato tricálcico, cayena amarilla, merkén, jengibre raíz, enebro, coriandro, semillas de apio, laurel, mejorana. Contiene apio.*
 
 **Maridaje sugerido:** Costillas, brisket, pulled pork, alitas de pollo, vegetales ahumados.
 
@@ -234,7 +234,7 @@ Pan rallado tostado en aceite de oliva según la receta de las nonnas sicilianas
 
 Una variante premium del clásico shichimi togarashi. El picante del gochigaru coreano y el ají se equilibran con sésamo dual, cítricos de mandarina, la estimulante pimienta de Sichuan y el umami del alga kombu. Adictivo y versátil.
 
-*Ingredientes: Pimiento gochigaru, ají molido, sésamo blanco, cáscara de mandarina, sésamo negro, jengibre, pimienta de Sichuan, semillas de amapola, alga kombu.*
+*Ingredientes: Pimiento gochugaru (flakes), cayena roja, sésamo blanco, sésamo negro, cáscara de mandarina, jengibre raíz, semillas de amapola, pimienta de Sichuan, alga kombu. Antioxidante: vitamina E (tocoferol). Contiene sésamo.*
 
 **Maridaje sugerido:** Ramen, udon, arroz, gyozas, tempura, aguacate.
 
