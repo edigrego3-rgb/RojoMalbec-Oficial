@@ -1,4 +1,4 @@
-const CACHE_NAME = 'blend-builder-v10';
+const CACHE_NAME = 'blend-builder-v11';
 const urlsToCache = [
     './',
     './index.html',

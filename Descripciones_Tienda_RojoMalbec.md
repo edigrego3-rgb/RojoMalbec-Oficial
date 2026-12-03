@@ -56,7 +56,7 @@ Un equilibrio magistral entre la frescura vibrante del limón y el calor suave d
 
 ---
 
-### SAL DE ROSAS Y ROMERO
+### SAL DE ROSAS Y ROMERO [DISCONTINUADO]
 
 **Romance aromático en estado puro.**
 
@@ -74,7 +74,7 @@ Una creación poética que fusiona la elegancia floral de los pétalos de rosa c
 
 Inspirada en las rutas de las especias que cruzaban los desiertos antiguos, esta sal exótica combina el ácido frutal del sumac con la intensidad aromática de la pimienta larga y el misterio ahumado del cardamomo negro. Una experiencia sensorial que transporta a tierras lejanas.
 
-*Ingredientes: Sal marina, sumac, pimienta larga, cardamomo negro.*
+*Ingredientes: Sal marina entrefina, sumac, pimienta larga quebrada, cardamomo negro.*
 
 **Maridaje sugerido:** Kebabs, hummus, carnes de caza, preparaciones árabes.
 
@@ -180,7 +180,7 @@ Todo el sabor del chimichurri y la salsa criolla, concentrado y listo para usar.
 
 ---
 
-### CURRY COLOMBO
+### CURRY COLOMBO [DISCONTINUADO]
 
 **El Caribe francés en estado puro.**
 
@@ -208,9 +208,9 @@ Un topping crujiente que transforma cualquier plato. El panko japonés se combin
 
 **La mezcla sagrada de Georgia.**
 
-El blend más emblemático de la cocina georgiana, usado en casi todos sus platos tradicionales. Una sinfonía de hierbas secas donde la mejorana, la caléndula y el fenogreco lideran, mientras el azafrán añade su toque dorado. Complejo, aromático e insustituible.
+El blend más emblemático de la cocina georgiana, usado en casi todos sus platos tradicionales. Una sinfonía de hierbas secas donde la mejorana, la ajedrea y la caléndula lideran junto al coriandro, el fenogreco y semillas de apio. Complejo, aromático e insustituible. *(En pausa / fuera de tienda online por el momento).*
 
-*Ingredientes: Mejorana, flor de caléndula, ajedrea, albahaca, coriandro, sésamo, semillas de eneldo, fenogreco, estragón, laurel, hinojo, azafrán.*
+*Ingredientes: Mejorana, ajedrea, flor de caléndula, albahaca, coriandro, semillas de sésamo blanco, fenogreco, estragón, semillas de eneldo, laurel, semillas de apio. CONTIENE SÉSAMO Y APIO.*
 
 **Maridaje sugerido:** Satsivi, lobio, sopas georgianas, guisos, pollo.
 

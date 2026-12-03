@@ -1,261 +1,230 @@
 const catalogo_data = [
     {
-        "Codigo": "RM-SAL-MAL",
+        "Codigo": "L SMAL",
         "Nombre": "Sal al Malbec",
         "Precio_Mayorista": 3500,
-        "Precio_Venta": 8000,
-        "CodigoLote": "L SMAL"
+        "Precio_Venta": 8000
     },
     {
-        "Codigo": "RM-SAL-BRI",
+        "Codigo": "L SBRI",
         "Nombre": "Sal British",
         "Precio_Mayorista": 3500,
-        "Precio_Venta": 8000,
-        "CodigoLote": "L SBRI"
+        "Precio_Venta": 8000
     },
     {
-        "Codigo": "RM-SAL-DE",
+        "Codigo": "L SLAH",
         "Nombre": "Sal de Hierbas Ahumadas",
         "Precio_Mayorista": 3500,
-        "Precio_Venta": 8000,
-        "CodigoLote": "L SLAH"
+        "Precio_Venta": 8000
     },
     {
-        "Codigo": "RM-SAL-LCH",
+        "Codigo": "L SLCH",
         "Nombre": "Sal de Limon y Chile (Suave)",
         "Precio_Mayorista": 3500,
-        "Precio_Venta": 8000,
-        "CodigoLote": "L SLCH"
+        "Precio_Venta": 8000
     },
     {
-        "Codigo": "RM-SAL-ROS",
-        "Nombre": "Sal de Rosas y Romero",
-        "Precio_Mayorista": 3500,
-        "Precio_Venta": 8000,
-        "CodigoLote": "L SROR"
-    },
-    {
-        "Codigo": "RM-SAL-DES",
+        "Codigo": "L SDES",
         "Nombre": "Sal del Desierto",
         "Precio_Mayorista": 8200,
-        "Precio_Venta": 14000,
-        "CodigoLote": "L SDES"
+        "Precio_Venta": 14000
     },
     {
-        "Codigo": "RM-SAL-HAW",
+        "Codigo": "L SNEG",
         "Nombre": "Sal Negra Tipo Hawaiana",
         "Precio_Mayorista": 3500,
-        "Precio_Venta": 8000,
-        "CodigoLote": "L SNEG"
+        "Precio_Venta": 8000
     },
     {
-        "Codigo": "RM-SAL-ESV",
+        "Codigo": "L SESV",
         "Nombre": "Sal Esvanetian",
         "Precio_Mayorista": 3500,
-        "Precio_Venta": 8000,
-        "CodigoLote": "L SESV"
+        "Precio_Venta": 8000
     },
     {
-        "Codigo": "RM-SAL-VIK",
+        "Codigo": "L SVIK",
         "Nombre": "Sal Vikinga Ahumada",
         "Precio_Mayorista": 3500,
-        "Precio_Venta": 8000,
-        "CodigoLote": "L SVIK"
+        "Precio_Venta": 8000
     },
     {
-        "Codigo": "RM-ADV-PER",
+        "Codigo": "L ADVI",
         "Nombre": "Advieh Persa",
         "Precio_Mayorista": 4200,
-        "Precio_Venta": 12000,
-        "CodigoLote": "L ADVI"
+        "Precio_Venta": 12000
     },
     {
-        "Codigo": "RM-BLE-AJO",
+        "Codigo": "L AJOH",
         "Nombre": "AJO A LAS HIERBAS GOURMET",
         "Precio_Mayorista": 4200,
-        "Precio_Venta": 12000,
-        "CodigoLote": "L AJOH"
+        "Precio_Venta": 12000
     },
     {
-        "Codigo": "RM-BLE-BBQ",
+        "Codigo": "L BBQX",
         "Nombre": "BBQ",
         "Precio_Mayorista": 4200,
-        "Precio_Venta": 12000,
-        "CodigoLote": "L BBQX"
+        "Precio_Venta": 12000
     },
     {
-        "Codigo": "RM-CRI-DES",
+        "Codigo": "L CRIO",
         "Nombre": "Criolla Deshidratada",
         "Precio_Mayorista": 4200,
-        "Precio_Venta": 12000,
-        "CodigoLote": "L CRIO"
+        "Precio_Venta": 12000
     },
     {
-        "Codigo": "RM-BLE-COL",
-        "Nombre": "Curry Colombo",
-        "Precio_Mayorista": 4200,
-        "Precio_Venta": 12000,
-        "CodigoLote": "L COLM"
-    },
-    {
-        "Codigo": "RM-KHM-SUN",
+        "Codigo": "L KHME",
         "Nombre": "KHMELI SUNELI",
         "Precio_Mayorista": 4200,
-        "Precio_Venta": 12000,
-        "CodigoLote": "L KHME"
+        "Precio_Venta": 12000
     },
     {
-        "Codigo": "RM-BLE-NAN",
+        "Codigo": "L NANA",
         "Nombre": "Nanami Tōgarashi",
         "Precio_Mayorista": 4200,
-        "Precio_Venta": 12000,
-        "CodigoLote": "L NANA"
+        "Precio_Venta": 12000
     },
     {
-        "Codigo": "RM-BLE-PAN",
+        "Codigo": "L PANC",
         "Nombre": "Panch Phoron",
         "Precio_Mayorista": 6200,
-        "Precio_Venta": 14000,
-        "CodigoLote": "L PANC"
+        "Precio_Venta": 14000
     },
     {
-        "Codigo": "RM-BLE-PES",
+        "Codigo": "L PSIC",
         "Nombre": "Pesto Siciliano con Pistacho",
         "Precio_Mayorista": 4200,
-        "Precio_Venta": 12000,
-        "CodigoLote": "L PSIC"
+        "Precio_Venta": 12000
     },
     {
-        "Codigo": "RM-PRO-VAD",
+        "Codigo": "L BPYM",
         "Nombre": "Vadouvan",
         "Precio_Mayorista": 4200,
-        "Precio_Venta": 12000,
-        "CodigoLote": "L BPYM"
+        "Precio_Venta": 12000
     },
     {
-        "Codigo": "RM-TAN-MAS",
+        "Codigo": "L TAND",
         "Nombre": "Tandoori Masala",
         "Precio_Mayorista": 4200,
-        "Precio_Venta": 12000,
-        "CodigoLote": "L TAND"
+        "Precio_Venta": 12000
     },
     {
-        "Codigo": "RM-BLE-ZAA",
+        "Codigo": "L ZAAT",
         "Nombre": "ZA'ATAR",
         "Precio_Mayorista": 4200,
-        "Precio_Venta": 12000,
-        "CodigoLote": "L ZAAT"
+        "Precio_Venta": 12000
     },
     {
-        "Codigo": "RM-BLE-SLO",
+        "Codigo": "L SLOO",
         "Nombre": "Sloppy Joe",
         "Precio_Mayorista": 4200,
-        "Precio_Venta": 12000,
-        "CodigoLote": "L SLOO"
+        "Precio_Venta": 12000
     },
     {
-        "Codigo": "RM-DIP-RAN",
+        "Codigo": "L DRAN",
         "Nombre": "Dip Ranch",
         "Precio_Mayorista": 4200,
-        "Precio_Venta": 12000,
-        "CodigoLote": "L DRAN"
+        "Precio_Venta": 12000
     },
     {
-        "Codigo": "RM-JER-JAM",
+        "Codigo": "L JERK",
         "Nombre": "Jerk Jamaica",
         "Precio_Mayorista": 4200,
-        "Precio_Venta": 12000,
-        "CodigoLote": "L JERK"
+        "Precio_Venta": 12000
     },
     {
-        "Codigo": "RM-BLE-CAL",
+        "Codigo": "L CAUT",
         "Nombre": "Caldo de Autor",
         "Precio_Mayorista": 6200,
-        "Precio_Venta": 14000,
-        "CodigoLote": "L CAUT"
+        "Precio_Venta": 14000
     },
     {
-        "Codigo": "RM-PIM-NEG",
+        "Codigo": "L PNEGA",
         "Nombre": "Pimienta Negra de Autor",
         "Precio_Mayorista": 12500,
-        "Precio_Venta": 21000,
-        "CodigoLote": "L PNEGA"
+        "Precio_Venta": 21000
     },
     {
-        "Codigo": "RM-PIM-ROJ",
+        "Codigo": "L PROJ",
         "Nombre": "Pimienta Roja y Pimienta Larga",
         "Precio_Mayorista": 12500,
-        "Precio_Venta": 21000,
-        "CodigoLote": "L PROJ"
+        "Precio_Venta": 21000
     },
     {
-        "Codigo": "RM-PIM-VER",
+        "Codigo": "L PVER",
         "Nombre": "Pimienta Verde de Autor",
         "Precio_Mayorista": 12500,
-        "Precio_Venta": 21000,
-        "CodigoLote": "L PVER"
+        "Precio_Venta": 21000
     },
     {
-        "Codigo": "RM-TEA-ROO",
+        "Codigo": "L ROOI",
         "Nombre": "Rooibos : Ambar Africano",
         "Precio_Mayorista": 6600,
-        "Precio_Venta": 12500,
-        "CodigoLote": "L ROOI"
+        "Precio_Venta": 12500
     },
     {
-        "Codigo": "RM-TE-KAR",
+        "Codigo": "L TKAR",
         "Nombre": "Te Karak",
         "Precio_Mayorista": 6600,
-        "Precio_Venta": 12500,
-        "CodigoLote": "L TKAR"
+        "Precio_Venta": 12500
     },
     {
-        "Codigo": "RM-TEA-PUE",
+        "Codigo": "L TPUE",
         "Nombre": "Te Pu-Erh Rojo Malbec",
         "Precio_Mayorista": 6600,
-        "Precio_Venta": 12500,
-        "CodigoLote": "L TPUE"
+        "Precio_Venta": 12500
     },
     {
-        "Codigo": "RM-BLE-ESP",
+        "Codigo": "L EPRO",
         "Nombre": "España Profunda",
         "Precio_Mayorista": 4200,
-        "Precio_Venta": 12000,
-        "CodigoLote": "L EPRO"
+        "Precio_Venta": 12000
     },
     {
-        "Codigo": "RM-BLE-MME",
+        "Codigo": "L MMEX",
         "Nombre": "Mole Mexicano de Autor",
         "Precio_Mayorista": 4200,
-        "Precio_Venta": 12000,
-        "CodigoLote": "L MMEX"
+        "Precio_Venta": 12000
     },
     {
-        "Codigo": "RM-QUA-EPI",
+        "Codigo": "L QEPI",
         "Nombre": "Quatre Epice",
         "Precio_Mayorista": 4200,
-        "Precio_Venta": 12000,
-        "CodigoLote": "L QEPI"
+        "Precio_Venta": 12000
     },
     {
-        "Codigo": "RM-BLE-GLU",
+        "Codigo": "L GLÜH",
         "Nombre": "Glühwein",
         "Precio_Mayorista": 4200,
-        "Precio_Venta": 12000,
-        "CodigoLote": "L GLÜH"
+        "Precio_Venta": 12000
     },
     {
-        "Codigo": "RM-TE-VER",
+        "Codigo": "L TVER",
         "Nombre": "TE VERDE DEL ZOCO",
         "Precio_Mayorista": 6600,
-        "Precio_Venta": 12500,
-        "CodigoLote": "L TVER"
+        "Precio_Venta": 12500
     },
     {
-        "Codigo": "RM-BLE-DRY",
+        "Codigo": "L DHOT",
         "Nombre": "DRY HOT HONEY",
         "Precio_Mayorista": 4200,
-        "Precio_Venta": 12000,
-        "CodigoLote": "L DHOT"
+        "Precio_Venta": 12000
+    },
+    {
+        "Codigo": "L SMTA",
+        "Nombre": "SAL AL MALBEC & TÉ AHUMADO",
+        "Precio_Mayorista": 6000,
+        "Precio_Venta": 8000
+    },
+    {
+        "Codigo": "L SMPR",
+        "Nombre": "SAL MARINA POULET RÔTI",
+        "Precio_Mayorista": 3200,
+        "Precio_Venta": 8000
+    },
+    {
+        "Codigo": "L TOMP",
+        "Nombre": "TOMATE & PUERRO",
+        "Precio_Mayorista": 4200,
+        "Precio_Venta": 12000
     }
 ];

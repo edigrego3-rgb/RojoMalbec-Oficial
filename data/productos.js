@@ -132,40 +132,6 @@ Tip del blender: Usala también como "sal de acabado" (finish salt) al momento d
     },
 
     {
-        id: 5,
-        nombre: "Sal de Rosas y Romero",
-        categoria: "sales",
-        emoji: "🌹",
-        imagen: "products/sal marina de rosas y romero.jpg",
-        tagline: "Romance aromático en estado puro.",
-        descripcion: `🌹 Sal de Pétalos de Rosas y Romero – Edición Alquimia
-
-El perfume en un cristal de sal. En Rojo Malbec no solo creamos condimentos, diseñamos experiencias sensoriales. Nuestra Sal de Rosas y Romero es el equilibrio perfecto entre la fuerza silvestre del monte y la elegancia sutil del jardín.
-
-El Aroma: El romero aporta notas amaderadas y frescas.
-
-La Textura: Pétalos de rosa deshidratados que se funden con los cristales de sal, aportando un matiz floral único.
-
-El Color: Un espectáculo visual de tonos rosados y verdes secos que elevan cualquier presentación.
-
-🍴 ¿Cómo usarla en tu cocina?
-
-Esta es una sal de finalización. El toque final que transforma un plato común en una obra de autor:
-
-Ensaladas Gourmet: Elevá una mezcla de rúcula, queso de cabra y nueces.
-
-Panadería Artesanal: Espolvoreala sobre una focaccia recién salida del horno.
-
-Carnes Blancas: Perfecta para pescados a la plancha o pollos al limón.
-
-El Secreto del Chef: Probala sobre un trozo de chocolate amargo o una ganache de chocolate. El contraste te va a volar la cabeza.
-
-📦 Envase 100g · Hecho a mano · Producto artesanal · Traslasierra 🌐 rojomalbec.com.ar`,
-        ingredientes: "Sal marina, petalos de rosas, romero, pimienta rosa",
-        maridaje: "Cordero, ensaladas gourmet, quesos de cabra, postres con frutas rojas"
-    },
-
-    {
         id: 6,
         nombre: "Sal del Desierto",
         categoria: "sales",
@@ -195,7 +161,7 @@ Toque Gourmet: Espolvorealo sobre Hummus, Babaganoush o incluso en el borde de u
 👨🍳 Tip de Chef: Usala al final de la cocción, justo antes de servir. La acidez del Sumac corta la grasa y limpia el paladar, mientras que el Cardamomo Negro deja un retrogusto ahumado inolvidable.
 
 📦 Envase 100g · Hecho a mano · Producto artesanal · Traslasierra 🌐 rojomalbec.com.ar`,
-        ingredientes: "Sal marina, sumac, cardamomo negro, pimienta larga",
+        ingredientes: "Sal marina entrefina, sumac, pimienta larga quebrada, cardamomo negro",
         maridaje: "Kebabs, hummus, carnes de caza, preparaciones árabes"
     },
 
@@ -346,28 +312,6 @@ Vegetales: Probá espolvorear unas batatas o choclos antes de asarlos.
 📦 Envase 50g · Hecho a mano · Producto artesanal · Traslasierra 🌐 rojomalbec.com.ar`,
         ingredientes: "Tomate deshidratado, pimentón español (ahumado), ajo granulado, cebolla en escama, azúcar de coco, hongo shiitake (tallo), sal marina, levadura nutricional, café tostado, pimienta blanca en grano, cascarilla de café, canela quebrada, fosfato tricálcico, cayena amarilla, merkén chileno, jengibre raíz, enebro, coriandro, semillas de apio, laurel, mejorana. ⚠️ CONTIENE APIO.",
         maridaje: "Costillas, brisket, pulled pork, alitas de pollo, vegetales ahumados"
-    },
-
-    {
-        id: 15,
-        nombre: "Curry Colombo",
-        categoria: "blends",
-        emoji: "🥥",
-        imagen: "products/Curry Colombo.png",
-        tagline: "El Caribe francés en estado puro.",
-        descripcion: `🌴 CURRY COLOMBO — Las Antillas Francesas Sabores del Caribe · Rojo Malbec
-
-¿Qué es el Colombo? Es EL curry del Caribe francés. Nació en Martinica y Guadalupe, traído por inmigrantes de Sri Lanka, y se convirtió en el plato nacional de las Antillas. No es un curry indio: es más fresco, más tropical, con coco y cítricos.
-
-Nuestro blend artesanal lleva coriandro, cúrcuma, sumac, arroz tostado, leche de coco, comino, ajo, mostaza, fenogreco, limón marroquí, pimienta blanca, ají y clavo de olor. Cremoso, tostado y equilibrado.
-
-Modo de uso: Disolver en leche de coco o caldos para crear salsas caribeñas vibrantes.
-
-Ideal para: Pollo, cabra, pescados, langostinos, vegetales tropicales.
-
-📦 Envase 50g · Hecho a mano · Producto artesanal · Traslasierra 🌐 rojomalbec.com.ar`,
-        ingredientes: "Coriandro, curcuma en raiz, arroz parborizado, leche de coco, sumac, ajo granulado, comino en grano, fenogreco, mostaza amarilla, pimienta blanca en grano, azucar mascabo, aji molido, clavo de olor",
-        maridaje: "Pollo, pescados, mariscos, arroz, vegetales tropicales"
     },
 
     {
