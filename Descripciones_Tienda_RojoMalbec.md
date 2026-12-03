@@ -294,7 +294,7 @@ El blend que da vida al legendario pollo tandoori. Coriandro, comino y cardamomo
 
 El condimento más antiguo del mundo, mencionado en textos bíblicos. Esta mezcla levantina combina el sumac ácido, el sésamo tostado y un trío de hierbas mediterráneas. Un sabor que define a todo Medio Oriente.
 
-*Ingredientes: Sumac, sésamo blanco, tomillo, mejorana, orégano, sal marina.*
+*Ingredientes: Sumac, semillas de sésamo blanco tostado, tomillo, mejorana, orégano, sal marina, ajwain. Antioxidante: vitamina E (tocoferol). Contiene sésamo.*
 
 **Maridaje sugerido:** Hummus, labneh, pita, huevos, ensaladas, aceite de oliva.
 
